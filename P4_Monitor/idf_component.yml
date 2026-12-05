@@ -1,0 +1,11 @@
+dependencies:
+  idf: ">=5.4.0"
+  espressif/esp32_p4_function_ev_board:
+    override_path: ../../common_components/espressif__esp32_p4_function_ev_board
+  espressif/esp_lcd_jd9165: "*"
+  espressif/esp-dsp: "^1.7.0"
+  chmorgan/esp-audio-player: "^1.0.0"
+  chmorgan/esp-file-iterator: "^1.0.0"
+  espressif/esp_wifi_remote: "^0.14.0"
+  espressif/esp_hosted: "2.12.0"
+  espressif/esp_jpeg: "*"
